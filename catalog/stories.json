@@ -1,0 +1,707 @@
+[
+  {
+    "id": "riemann-hypothesis",
+    "title": "The Riemann proof computers can check",
+    "shelf": "Must Read",
+    "date": "2026-11-21",
+    "dateLabel": "Nov 20–21",
+    "status": "Formally verified",
+    "summary": "A conjecture about the distribution of prime numbers stood for more than a century. Levent Alpöge released an AI-assisted proof on November 20. The next day, the Lean FRO and Mathlib Initiative said independent checks had confirmed the statement and its proof.",
+    "why": "Computers can now check a proof of a question first posed in 1859. The episode also shows the value of a verifiable result: readers can inspect the evidence rather than take a model's confidence at face value.",
+    "details": "The team checked that the exported proof proved exactly Mathlib’s Riemann hypothesis statement, then ran it through several proof checkers. Clay still lists the problem as active and has a separate prize process. Nature also reported a separate human-written proof claim.",
+    "aliases": [
+      "Levent Alpöge",
+      "prime numbers",
+      "math proof",
+      "zeta function",
+      "Mathlib",
+      "Lean"
+    ],
+    "topics": [
+      "Science & Math"
+    ],
+    "sources": [
+      {
+        "title": "Read the independent Lean verification",
+        "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+      },
+      {
+        "title": "See Clay’s current problem status",
+        "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+      },
+      {
+        "title": "Read Nature’s reporting on both claims",
+        "url": "https://www.nature.com/articles/d41586-026-03812-7"
+      },
+      {
+        "title": "Explore the technical verification at MIT",
+        "url": "https://math.mit.edu/~drew/grh/"
+      }
+    ]
+  },
+  {
+    "id": "siri-ai-developer-preview",
+    "title": "Apple opens Siri AI integrations to developers",
+    "shelf": "News",
+    "date": "2026-11-03",
+    "status": "Developer preview",
+    "summary": "Apple is letting developers connect their apps to Siri AI through a preview on supported operating system betas. It is an early opportunity for app makers to test how Siri can take useful actions inside their apps.",
+    "why": "The change could move routine tasks out of menus and into a request to Siri. The beta requirements matter for anyone who wants to try it today.",
+    "details": "Apple’s developer announcement points to the current setup, eligible operating system versions and tools for building integrations.",
+    "aliases": [
+      "Apple",
+      "Siri",
+      "App Intents",
+      "iPhone",
+      "iOS"
+    ],
+    "topics": [
+      "Agents",
+      "Everyday AI"
+    ],
+    "sources": [
+      {
+        "title": "Read Apple’s developer announcement",
+        "url": "https://developer.apple.com/news/?id=gdk2umrf"
+      }
+    ]
+  },
+  {
+    "id": "claude-fable-mythos-5-2",
+    "title": "Anthropic releases Fable and Mythos 5.2",
+    "shelf": "News",
+    "date": "2026-11-09",
+    "status": "Released",
+    "summary": "Anthropic introduced two Claude models under the 5.2 name. Its announcement sets out where Fable and Mythos are available and describes how Anthropic evaluated their capabilities and risks.",
+    "why": "It helps to separate the two names when a demo or benchmark makes the rounds. Access and intended uses can differ between otherwise related models.",
+    "details": "Anthropic's launch material links its technical evaluation. Treat scores in that material as measurements from the company’s test setup.",
+    "aliases": [
+      "Anthropic",
+      "Claude",
+      "Fable 5.2",
+      "Mythos 5.2",
+      "Claude Fable"
+    ],
+    "topics": [
+      "Agents",
+      "Developer Tools"
+    ],
+    "sources": [
+      {
+        "title": "Read Anthropic’s release and evaluations",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ]
+  },
+  {
+    "id": "grok-bot-1-0",
+    "title": "Grok Bot becomes a shared teammate",
+    "shelf": "News",
+    "date": "2026-11-11",
+    "status": "Vendor announcement",
+    "summary": "xAI introduced an update that puts shared Grok bots in team spaces. The company says a bot can join discussions in Slack, Teams and video calls and follow up on work still in progress.",
+    "why": "The assistant moves into spaces where several people already talk and make decisions. That makes the bot’s access, who can direct it, and when it acts important design choices for teams.",
+    "details": "Check the announcement for which workspace integrations and follow-up behaviors are available to your team.",
+    "aliases": [
+      "xAI",
+      "Grok",
+      "Grok Bot",
+      "Slack",
+      "Teams",
+      "workplace agents"
+    ],
+    "topics": [
+      "Agents",
+      "Work & Business"
+    ],
+    "sources": [
+      {
+        "title": "Read xAI’s Grok Bot announcement",
+        "url": "https://x.ai/news/grok-bot-1-0"
+      }
+    ]
+  },
+  {
+    "id": "gpt-6-2-astra-sol",
+    "title": "OpenAI adds GPT‑6.2 Astra and Sol to its API",
+    "shelf": "News",
+    "date": "2026-11-17",
+    "status": "API release",
+    "summary": "OpenAI listed GPT‑6.2 Astra and Sol in its API release notes. The release is aimed at people building products and workflows on the API, where they can choose which model to call.",
+    "why": "An API launch tells builders which models their applications can use. A separate rollout determines whether someone can select a model in the ChatGPT app.",
+    "details": "The dated release notes identify both models and point builders to the relevant platform documentation.",
+    "aliases": [
+      "OpenAI",
+      "GPT 6.2",
+      "Astra",
+      "Sol",
+      "API"
+    ],
+    "topics": [
+      "Agents",
+      "Developer Tools"
+    ],
+    "sources": [
+      {
+        "title": "Read OpenAI’s model release notes",
+        "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+      }
+    ]
+  },
+  {
+    "id": "gemini-4-neon",
+    "title": "Google launches Gemini 4 Neon",
+    "shelf": "News",
+    "date": "2026-11-18",
+    "status": "Vendor announcement",
+    "summary": "Google added Neon to the Gemini 4 model family. Its announcement describes the launch, the evaluations the company uses to compare Neon with other models and the routes for trying it.",
+    "why": "Model names multiply fast. For a practical comparison, start with the task you need to do, then check your access and whether a published test reflects that task.",
+    "details": "Google is the source of the launch benchmarks. The announcement sets out the test results and available entry points.",
+    "aliases": [
+      "Google",
+      "DeepMind",
+      "Gemini",
+      "Gemini 4",
+      "Neon"
+    ],
+    "topics": [
+      "Agents",
+      "Developer Tools"
+    ],
+    "sources": [
+      {
+        "title": "Read Google’s Gemini 4 Neon announcement",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+      }
+    ]
+  },
+  {
+    "id": "meta-muse-uk",
+    "title": "Meta brings its Muse assistant to the UK",
+    "shelf": "News",
+    "date": "2026-11-23",
+    "status": "UK rollout",
+    "summary": "Meta introduced Muse to adults in the UK for tasks like chasing a refund or keeping up with the school calendar. Meta says users choose which apps it can access and approve sensitive actions. Reuters reported early safety mishaps in the broader project.",
+    "why": "An assistant that takes action can save time, and its permissions determine the kinds of mistakes it can make. Check what Muse asks to access before trying it.",
+    "details": "Meta describes permission settings and a confirmation step for actions such as sending an email or making a purchase. Reuters offers an independent account of incidents during earlier use.",
+    "aliases": [
+      "Meta",
+      "Muse",
+      "United Kingdom",
+      "shopping agents",
+      "permissions"
+    ],
+    "topics": [
+      "Agents",
+      "Everyday AI"
+    ],
+    "sources": [
+      {
+        "title": "Read Meta’s UK rollout announcement",
+        "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/"
+      },
+      {
+        "title": "Read Reuters’ reporting on early incidents",
+        "url": "https://www.reuters.com/legal/litigation/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/"
+      }
+    ]
+  },
+  {
+    "id": "mubi-ai-video-art",
+    "title": "MUBI looks at AI-haunted video art",
+    "shelf": "Entertainment",
+    "date": "2026-11-09",
+    "status": "Critical essay",
+    "summary": "An essay in MUBI Notebook revisits Jon Rafman’s Main Stream Media Network, an earlier long-form video work steeped in internet horror and strange animation. The essay considers what it feels like to spend time inside that world.",
+    "why": "It makes room for a question often lost in launch coverage: what does this imagery do to a viewer?",
+    "details": "The date refers to the November essay. Rafman’s work dates to 2025.",
+    "aliases": [
+      "MUBI",
+      "Notebook",
+      "Jon Rafman",
+      "Main Stream Media Network",
+      "film criticism"
+    ],
+    "topics": [
+      "Creative Tools",
+      "Culture & Media"
+    ],
+    "sources": [
+      {
+        "title": "Read the essay in MUBI Notebook",
+        "url": "https://mubi.com/en/notebook/posts/real-horrorshow"
+      }
+    ]
+  },
+  {
+    "id": "fable-blender",
+    "title": "Watch a creator use Fable 5.2 with Blender",
+    "shelf": "Entertainment",
+    "date": "2026-11-10",
+    "status": "Creator demonstration",
+    "summary": "Riley Brown shared a short demonstration involving Claude Fable 5.2 and Blender. The clip gives people outside 3D production a concrete example of an AI model participating in a creative workflow.",
+    "why": "A finished image tells you what a creator got out. Watching the workflow gives you clues about where Blender, the model and the creator each contributed.",
+    "details": "Brown describes generating Blender assets and camera movement code, using ElevenLabs for music and renting cloud GPUs for the render. The numbers in the clip are his account of one workflow.",
+    "aliases": [
+      "Riley Brown",
+      "Blender",
+      "Fable",
+      "Fable 5.2",
+      "Claude",
+      "3D animation"
+    ],
+    "topics": [
+      "Creative Tools",
+      "Culture & Media"
+    ],
+    "sources": [
+      {
+        "title": "Open the indexed creator video",
+        "url": "https://www.artificial-intelligence.video/videos/riley-brown-claude-fable-5-2-blender-video/"
+      },
+      {
+        "title": "Open the creator’s YouTube video",
+        "url": "https://www.youtube.com/watch?v=TGqnAY2KWe8"
+      }
+    ]
+  },
+  {
+    "id": "suno-bridge-ableton",
+    "title": "Suno Bridge brings generated tracks into Ableton",
+    "shelf": "Entertainment",
+    "date": "2026-11-13",
+    "status": "Beta",
+    "summary": "Suno introduced a beta that moves generated stems into an Ableton production session. Stems are separate parts of a recording, such as vocals or drums, that can be edited, muted and mixed independently.",
+    "why": "A producer can bring just one part into a track and work on it with the same tools used for every other sample or recording.",
+    "details": "Suno lists the beta as Mac only and recommends Ableton Live 12. Check the product page for current requirements.",
+    "aliases": [
+      "Suno",
+      "Suno Bridge",
+      "Ableton",
+      "Live 12",
+      "stems",
+      "music production"
+    ],
+    "topics": [
+      "Creative Tools",
+      "Culture & Media"
+    ],
+    "sources": [
+      {
+        "title": "See Suno’s Bridge release and system requirements",
+        "url": "https://suno.com/blog/introducing-bridge"
+      }
+    ]
+  },
+  {
+    "id": "genie-4-explorable-worlds",
+    "title": "Genie 4 lets you step into generated worlds",
+    "shelf": "Entertainment",
+    "date": "2026-11-18",
+    "status": "Google AI Ultra",
+    "summary": "Google announced Genie 4 in Project Genie, where people can explore interactive environments generated by a world model. The announcement describes adjusting an environment while you move through it.",
+    "why": "Interactive scenes let creators test what a place feels like from several viewpoints. A still image offers one view, and a video determines the route in advance.",
+    "details": "Google lists Google AI Ultra access for the Project Genie rollout. Check the announcement for supported locations and access requirements.",
+    "aliases": [
+      "Google",
+      "DeepMind",
+      "Project Genie",
+      "Genie 4",
+      "world models",
+      "interactive worlds"
+    ],
+    "topics": [
+      "Creative Tools",
+      "Science & Math"
+    ],
+    "sources": [
+      {
+        "title": "See Google’s Project Genie announcement and demos",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+      }
+    ]
+  },
+  {
+    "id": "african-ai-film-festival",
+    "title": "Kenyan and Nigerian films win at the African AI Film Festival",
+    "shelf": "Entertainment",
+    "date": "2026-11-21",
+    "status": "Festival awards",
+    "summary": "The African AI Film Festival named Nigeria’s The Day They Took Our Light Best of Festival. Kenya’s The Star Weaver, directed by Craig Nyanjom, received the Cultural Resonance award.",
+    "why": "A programme puts the filmmakers and their stories first. It gives viewers a chance to explore how artists across several countries are using the tools.",
+    "details": "The festival lists a November 21 premiere in Hollywood and a December 12 screening in Kampala. The organizer publishes the programme and results.",
+    "aliases": [
+      "African AI Film Festival",
+      "Kenya",
+      "Nigeria",
+      "Kampala",
+      "The Star Weaver",
+      "The Day They Took Our Light"
+    ],
+    "topics": [
+      "Creative Tools",
+      "Culture & Media"
+    ],
+    "sources": [
+      {
+        "title": "Browse the festival’s official selection",
+        "url": "https://africanaifilmfestival.org/selections"
+      },
+      {
+        "title": "Open the festival website",
+        "url": "https://africanaifilmfestival.org/"
+      },
+      {
+        "title": "See the official festival winners",
+        "url": "https://africanaifilmfestival.org/winners.html"
+      }
+    ]
+  },
+  {
+    "id": "tidal-generated-music",
+    "title": "Tidal bans fully AI-generated music",
+    "shelf": "Entertainment",
+    "date": "2026-11-24",
+    "status": "Reported platform policy",
+    "summary": "Music Business Worldwide reports that Tidal has announced a ban on fully AI-generated music. The wording matters for musicians who use a mix of recording, production and generative tools.",
+    "why": "A streaming service’s policy can affect what a listener finds and whether an artist can distribute a track. Look for the platform’s definition of fully generated and any disclosure requirements.",
+    "details": "The trade report has the announced scope and implementation details. Artists should check the live distribution rules for changes.",
+    "aliases": [
+      "Tidal",
+      "AI music",
+      "generated music",
+      "streaming",
+      "music distribution"
+    ],
+    "topics": [
+      "Culture & Media",
+      "Policy & Trust"
+    ],
+    "sources": [
+      {
+        "title": "Read Music Business Worldwide’s reporting",
+        "url": "https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/"
+      }
+    ]
+  },
+  {
+    "id": "eu-digital-fairness-act-agents",
+    "title": "Europe proposes new rules for shopping agents",
+    "shelf": "Must Read",
+    "date": "2026-11-11",
+    "status": "Legislative proposal",
+    "summary": "The European Commission’s proposed Digital Fairness Act addresses online buying and selling practices. It includes provisions relevant to a future where a shopping assistant can compare prices or make choices for a customer.",
+    "why": "If you delegate a purchase, it matters whether the recommendation reflects your priorities, the seller’s incentives or both. The Commission’s proposal brings those questions into consumer policy.",
+    "details": "The linked Commission release describes the proposal. Follow the legislative process for any changes before the rules take effect.",
+    "aliases": [
+      "European Union",
+      "European Commission",
+      "Digital Fairness Act",
+      "shopping agents",
+      "consumer protection"
+    ],
+    "topics": [
+      "Policy & Trust",
+      "Agents"
+    ],
+    "sources": [
+      {
+        "title": "Read the European Commission’s proposal summary",
+        "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2407/IP_26_2407_EN.pdf"
+      }
+    ]
+  },
+  {
+    "id": "chatgpt-wallet",
+    "title": "What happens when ChatGPT can hold a card?",
+    "shelf": "Must Read",
+    "date": "2026-11-13",
+    "status": "Limited rollout",
+    "summary": "OpenAI introduced ChatGPT Wallet to make it easier to pay during supported purchases. The launch raises practical questions about which details are stored, when a payment is authorized and who handles a problem with an order.",
+    "why": "Giving an assistant access to a payment method makes the confirmation step more consequential. Knowing who handles the transaction helps when an order needs to be changed or refunded.",
+    "details": "The announcement describes where the rollout applies. The separate wallet terms address payment information and the relationship between the platform and the purchase.",
+    "aliases": [
+      "ChatGPT",
+      "OpenAI",
+      "Wallet",
+      "shopping agent",
+      "payments",
+      "card"
+    ],
+    "topics": [
+      "Agents",
+      "Everyday AI",
+      "Policy & Trust"
+    ],
+    "sources": [
+      {
+        "title": "Read OpenAI’s Wallet announcement",
+        "url": "https://openai.com/index/introducing-chatgpt-wallet/"
+      },
+      {
+        "title": "Read the Wallet terms",
+        "url": "https://openai.com/policies/chatgpt-wallet-terms/"
+      }
+    ]
+  },
+  {
+    "id": "cop31-ai-environment",
+    "title": "COP31 puts AI’s environmental costs on the agenda",
+    "shelf": "Must Read",
+    "date": "2026-11-16",
+    "status": "Voluntary pledge",
+    "summary": "An AI pledge announced around COP31 puts the technology’s environmental footprint and potential applications in the same discussion. The ITU announcement describes the commitments and the groups involved.",
+    "why": "The usefulness of a commitment depends on whether people can measure progress. Look for what participants promise to report about energy, emissions and other impacts.",
+    "details": "Check the pledge text for the scope of each voluntary commitment and how its signatories intend to follow through.",
+    "aliases": [
+      "COP31",
+      "climate",
+      "AI energy",
+      "data centre",
+      "environment",
+      "ITU",
+      "Antalya AI Pledge"
+    ],
+    "topics": [
+      "Policy & Trust",
+      "Science & Math"
+    ],
+    "sources": [
+      {
+        "title": "Read the ITU’s COP31 pledge announcement",
+        "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-COP31-Antalya-AI-Pledge.aspx"
+      }
+    ]
+  },
+  {
+    "id": "wazzii-kenya-whatsapp-referrals",
+    "title": "A Kenyan WhatsApp service explores AI-assisted referrals",
+    "shelf": "Must Read",
+    "date": "2026-11-16",
+    "status": "Discovery-stage project",
+    "summary": "Girl Effect is exploring an AI-assisted referral system for WAZZII, a WhatsApp service in Kenya. The tender describes a discovery stage that includes consent-based follow-up and a continuing role for human support.",
+    "why": "A referral is only useful if someone can act on it safely. Consent, a reachable person and up-to-date information about local services matter as much as an automated reply.",
+    "details": "The tender sets out the intended work and project stage. Check the project’s own updates for any later rollout.",
+    "aliases": [
+      "WAZZII",
+      "Girl Effect",
+      "Kenya",
+      "WhatsApp",
+      "health referrals",
+      "human support"
+    ],
+    "topics": [
+      "Everyday AI",
+      "Policy & Trust"
+    ],
+    "sources": [
+      {
+        "title": "Read Girl Effect’s WAZZII tender",
+        "url": "https://job-boards.greenhouse.io/girleffect/jobs/8944408002"
+      }
+    ]
+  },
+  {
+    "id": "tiktok-ai-content-controls",
+    "title": "TikTok tests controls for how much AI content you see",
+    "shelf": "Must Read",
+    "date": "2026-11-19",
+    "status": "Feature test",
+    "summary": "TikTok says it is testing ways to give people more say in how much AI-generated content appears in their feed. The announcement also describes changes around how that content is identified.",
+    "why": "A label helps when you are already looking at a clip. A feed control could affect what reaches you in the first place, and it depends on whether the platform can identify the content accurately.",
+    "details": "The TikTok announcement describes a test. Check it for availability and rollout details before looking for the control in the app.",
+    "aliases": [
+      "TikTok",
+      "AI video",
+      "AI content",
+      "feed filter",
+      "labelling",
+      "transparency"
+    ],
+    "topics": [
+      "Culture & Media",
+      "Policy & Trust"
+    ],
+    "sources": [
+      {
+        "title": "Read TikTok’s test announcement",
+        "url": "https://newsroom.tiktok.com/TikTok-more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-150"
+      }
+    ]
+  },
+  {
+    "id": "hackertube-spin-offs",
+    "title": "A weekend of HackerTube spin-offs",
+    "shelf": "Curiosity",
+    "date": "2026-11-03",
+    "dateLabel": "Nov 1–3",
+    "status": "Independent reporting",
+    "summary": "HackerTube resurfaced videos people had recommended on Hacker News. By the start of November, other makers were applying the idea to books and other recommendations buried in the same archive.",
+    "why": "Search can be a form of curation. By choosing which conversation to search and what counts as a recommendation, each builder turned the same community archive into a different place to explore.",
+    "details": "The original project appeared on October 31. State of Indie Hacking traces the burst of follow-on projects through the opening days of November.",
+    "aliases": [
+      "HackerTube",
+      "HackerBooks",
+      "Hacker News",
+      "Karpathy",
+      "recommendations",
+      "search"
+    ],
+    "topics": [
+      "Developer Tools",
+      "Culture & Media"
+    ],
+    "sources": [
+      {
+        "title": "Read the account of the spin-off wave",
+        "url": "https://www.stateofindiehacking.com/stories/hackertube-show-hn-clone-wave/"
+      },
+      {
+        "title": "Explore the original HackerTube",
+        "url": "https://hackertube.org/"
+      }
+    ]
+  },
+  {
+    "id": "fo-wajo-household",
+    "title": "The AI that remembers who’s coming to dinner",
+    "shelf": "Curiosity",
+    "date": "2026-11-20",
+    "dateLabel": "Nov 6–20",
+    "status": "Product updates",
+    "summary": "November updates to Fo by Wajo made contacts and dates easier to find and added ways to share a planning page selectively or receive updates by text. Think of a dinner plan that changes while everybody is in a different group chat.",
+    "why": "Household coordination is full of small handoffs. A useful assistant needs to keep the plan current and help the right people see it.",
+    "details": "Fo was already available before November. The dated changelog also covers changes around trip planning and contacts.",
+    "aliases": [
+      "Fo",
+      "Wajo",
+      "household tasks",
+      "SMS",
+      "planning",
+      "contacts",
+      "group chat"
+    ],
+    "topics": [
+      "Everyday AI",
+      "Agents"
+    ],
+    "sources": [
+      {
+        "title": "Read Fo’s November changelog",
+        "url": "https://wajo.ai/changelog"
+      }
+    ]
+  },
+  {
+    "id": "claude-sheets-whiteboards-data",
+    "title": "Claude gets spreadsheets, whiteboards and dashboards",
+    "shelf": "Curiosity",
+    "date": "2026-11-10",
+    "status": "Product guide",
+    "summary": "Anthropic describes ways to organize work in Claude through sheets, whiteboards and data views. A rough list of tasks can become something you can sort, summarize or inspect as the plan changes.",
+    "why": "A table or board gives you a way to see what an assistant changed and catch mistakes before they spread through a project.",
+    "details": "The guide shows which workspaces Claude provides and how its data features fit into a task.",
+    "aliases": [
+      "Anthropic",
+      "Claude",
+      "sheets",
+      "whiteboards",
+      "dashboards",
+      "spreadsheet",
+      "data"
+    ],
+    "topics": [
+      "Everyday AI",
+      "Work & Business"
+    ],
+    "sources": [
+      {
+        "title": "Read Anthropic’s guide to working with sheets and data",
+        "url": "https://claude.com/resources/articles/sheets-whiteboards-data"
+      }
+    ]
+  },
+  {
+    "id": "amd-world-labs-acquisition",
+    "title": "AMD buys a team building explorable worlds",
+    "shelf": "Curiosity",
+    "date": "2026-11-16",
+    "status": "Acquisition completed",
+    "summary": "AMD said it had completed its acquisition of World Labs, a company working on AI that represents and generates 3D environments. A world model aims to capture enough of a scene for someone to move around in it.",
+    "why": "3D generation connects creative software, robotics and computing infrastructure. The acquisition puts a team working on that connection inside a major chipmaker.",
+    "details": "AMD’s announcement dates the completion to November 16 and describes the company’s stated rationale.",
+    "aliases": [
+      "AMD",
+      "World Labs",
+      "spatial intelligence",
+      "world models",
+      "3D generation"
+    ],
+    "topics": [
+      "Creative Tools",
+      "Work & Business"
+    ],
+    "sources": [
+      {
+        "title": "Read AMD’s acquisition announcement",
+        "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/"
+      }
+    ]
+  },
+  {
+    "id": "replit-missions",
+    "title": "Replit Missions gives agent teams a project brief",
+    "shelf": "Curiosity",
+    "date": "2026-11-17",
+    "status": "Vendor announcement",
+    "summary": "Replit introduced Missions as a way to give agents a project brief with a goal and boundaries. The product announcement describes managing the work at the level of a mission and tracking what the agents do.",
+    "why": "A useful brief specifies what counts as success, what it can cost and where the agent should stop and ask. Those decisions matter more as a task gets longer.",
+    "details": "Examples in the launch post illustrate Replit’s intended workflow. Check the product’s current controls for budget, permissions and review.",
+    "aliases": [
+      "Replit",
+      "Missions",
+      "coding agents",
+      "agent teams",
+      "project management"
+    ],
+    "topics": [
+      "Agents",
+      "Developer Tools"
+    ],
+    "sources": [
+      {
+        "title": "Read Replit’s Missions announcement",
+        "url": "https://replit.com/blog/introducing-replit-missions"
+      }
+    ]
+  },
+  {
+    "id": "mcp-dev-summit-nairobi",
+    "title": "Nairobi hosts an MCP developer summit",
+    "shelf": "Curiosity",
+    "date": "2026-11-20",
+    "dateLabel": "Nov 19–20",
+    "status": "Developer event",
+    "summary": "Developers gathered in Nairobi for a summit on the Model Context Protocol. MCP gives assistants a shared way to communicate with tools and information sources, so developers can build an integration that more than one assistant can use.",
+    "why": "As assistants begin to use more tools, how they connect matters for builders who maintain integrations and for the people who rely on the resulting workflows.",
+    "details": "The Linux Foundation event site gives the Nairobi programme and links to event materials where available.",
+    "aliases": [
+      "Nairobi",
+      "Kenya",
+      "MCP",
+      "Model Context Protocol",
+      "Linux Foundation",
+      "agents"
+    ],
+    "topics": [
+      "Agents",
+      "Developer Tools"
+    ],
+    "sources": [
+      {
+        "title": "See the Linux Foundation’s event programme",
+        "url": "https://events.linuxfoundation.org/mcp-dev-summit-nairobi/"
+      }
+    ]
+  }
+]

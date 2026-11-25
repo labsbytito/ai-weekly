@@ -1,0 +1,102 @@
+{
+  "riemann": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf/page1-500px-Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf",
+    "credit": "Bernhard Riemann, 1859 · Wikimedia Commons",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "First page of Bernhard Riemann’s 1859 paper on prime numbers",
+    "type": "Historical facsimile",
+    "focal": "50% 25%"
+  },
+  "riemann-portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Portrait_of_Bernhard_Riemann_%281826-1866%29%2C_Mathematician_%282551069295%29.jpg/960px-Portrait_of_Bernhard_Riemann_%281826-1866%29%2C_Mathematician_%282551069295%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Bernhard_Riemann_(1826-1866),_Mathematician_(2551069295).jpg",
+    "credit": "Unidentified photographer, 1863 · Smithsonian Libraries",
+    "license": "No known copyright restrictions",
+    "licenseUrl": "https://www.flickr.com/photos/smithsonian/2551069295/",
+    "alt": "Archival portrait of mathematician Bernhard Riemann, looking to his right",
+    "type": "Historical photograph",
+    "focal": "50% 32%"
+  },
+  "cinema": {
+    "url": "https://images.unsplash.com/photo-1643753072748-cac34c448e3f?auto=format&fit=crop&w=1200&q=78",
+    "source": "https://unsplash.com/photos/a-theater-with-red-seats-and-a-projector-screen-k1bRs5Nvq4c",
+    "credit": "Denise Jans · Unsplash",
+    "alt": "Rows of red cinema seats facing a blank projection screen",
+    "type": "Illustrative photograph",
+    "focal": "50% 54%",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "projector": {
+    "url": "https://images.unsplash.com/photo-1777639629538-b96a43f6690d?auto=format&fit=crop&w=1100&q=77",
+    "source": "https://unsplash.com/photos/film-reel-on-a-vintage-projector-close-up-projector-7BsVs1WozGw",
+    "credit": "Alexandr Popadin · Unsplash",
+    "alt": "Film loop passing through the gate of a vintage projector",
+    "type": "Illustrative photograph",
+    "focal": "50% 50%",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "chip": {
+    "url": "https://images.unsplash.com/photo-1758549885423-819fd86e04f0?auto=format&fit=crop&w=1100&q=77",
+    "source": "https://unsplash.com/photos/close-up-of-a-computer-processor-chip-on-circuit-board-cMoE2tU_BbM",
+    "credit": "He Junhui · Unsplash",
+    "alt": "Close-up of a processor mounted on a circuit board",
+    "type": "Illustrative photograph",
+    "focal": "50% 49%",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "editing": {
+    "url": "https://images.unsplash.com/photo-1757845524683-611470b2d7ce?auto=format&fit=crop&w=1100&q=78",
+    "source": "https://unsplash.com/photos/filmmakers-setup-with-cameras-lenses-and-monitors-na8R4tWL73I",
+    "credit": "Jakub Żerdzicki · Unsplash",
+    "alt": "Filmmaking workspace with monitors, lenses and cameras",
+    "type": "Illustrative photograph",
+    "focal": "50% 55%",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "audio": {
+    "url": "https://images.unsplash.com/photo-1608333195448-88210e9e444f?auto=format&fit=crop&w=1000&q=78",
+    "source": "https://unsplash.com/photos/a-sound-mixing-console-in-a-recording-studio-JMVDrEfp9Q0",
+    "credit": "Emily Lewis · Unsplash",
+    "alt": "Faders and controls on a studio mixing desk",
+    "type": "Illustrative photograph",
+    "focal": "55% 50%",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "team": {
+    "url": "https://images.unsplash.com/photo-1704440452002-d14e303fec20?auto=format&fit=crop&w=1100&q=78",
+    "source": "https://unsplash.com/photos/a-group-of-people-sitting-at-a-table-with-a-laptop-MzqniYN2OGM",
+    "credit": "Creatopy · Unsplash",
+    "alt": "Colleagues gathered around laptops at a meeting table",
+    "type": "Illustrative photograph",
+    "focal": "50% 50%",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "night": {
+    "url": "https://images.unsplash.com/photo-1751200065687-a126e7c304da?auto=format&fit=crop&w=1100&q=78",
+    "source": "https://unsplash.com/photos/a-dark-office-space-with-computer-and-desk-teRVpNnlR_c",
+    "credit": "Zoshua Colah · Unsplash",
+    "alt": "A dim office with a laptop and a small desk lamp",
+    "type": "Illustrative photograph",
+    "focal": "50% 50%",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  "desk": {
+    "url": "https://images.pexels.com/photos/97987/pexels-photo-97987.jpeg?auto=compress&cs=tinysrgb&w=1120",
+    "source": "https://www.pexels.com/photo/cup-smartphone-desk-notebook-97987/",
+    "credit": "Markus Spiske · Pexels",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "alt": "A smartphone, notebook and cup on a wooden desk",
+    "type": "Illustrative photograph",
+    "focal": "52% 50%"
+  }
+}

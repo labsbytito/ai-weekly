@@ -1,0 +1,275 @@
+#archive-app {
+  --archive-ink: var(--ink, #171316);
+  --archive-paper: var(--paper, #f4ebe1);
+  --archive-accent: #902d26;
+  --archive-muted: #594d51;
+  --archive-rule: #c5b5ad;
+  --archive-display: var(--display, var(--serif, Georgia, serif));
+  --archive-sans: var(--sans, system-ui, sans-serif);
+  color: var(--archive-ink);
+  background: var(--archive-paper);
+  font-family: var(--archive-sans);
+}
+
+#archive-app .archive-inner {
+  width: min(100% - 3rem, 66rem);
+  margin-inline: auto;
+}
+
+#archive-app .archive-header {
+  padding-block: clamp(1.65rem, 4vw, 2.75rem) clamp(1.4rem, 3vw, 2rem);
+  border-bottom: 1px solid var(--archive-rule);
+}
+
+#archive-app .archive-title {
+  margin: 0;
+  font: 700 clamp(2.6rem, 6vw, 3.6rem)/1 var(--archive-display);
+  letter-spacing: -.035em;
+}
+
+#archive-app .archive-intro {
+  max-width: 44rem;
+  margin: .45rem 0 1.3rem;
+  color: var(--archive-muted);
+  line-height: 1.5;
+}
+
+#archive-app .archive-form {
+  display: grid;
+  grid-template-columns: minmax(12rem, 1fr) minmax(10rem, 16rem) auto;
+  align-items: end;
+  gap: .75rem;
+}
+
+#archive-app .archive-field {
+  display: grid;
+  gap: .4rem;
+  min-width: 0;
+}
+
+#archive-app .archive-field label,
+#archive-app .archive-result-count,
+#archive-app .archive-result__meta {
+  font: 500 .86rem/1.45 var(--archive-sans);
+}
+
+#archive-app .archive-form input,
+#archive-app .archive-form select,
+#archive-app .archive-submit {
+  border-radius: 0;
+  min-width: 0;
+  min-height: 3rem;
+  font: 500 1rem/1.2 var(--archive-sans);
+}
+
+#archive-app .archive-form input,
+#archive-app .archive-form select {
+  width: 100%;
+  border: 1px solid var(--archive-rule);
+  background: #fffaf4;
+  color: var(--archive-ink);
+  padding: .65rem .75rem;
+}
+
+#archive-app .archive-form input::placeholder {
+  color: var(--archive-muted);
+}
+
+#archive-app .archive-submit {
+  cursor: pointer;
+  border: 1px solid var(--archive-ink);
+  background: var(--archive-ink);
+  color: var(--archive-paper);
+  padding: .7rem 1.3rem;
+}
+
+#archive-app .archive-submit:hover {
+  background: var(--archive-accent);
+  border-color: var(--archive-accent);
+}
+
+#archive-app .archive-body {
+  min-height: 26rem;
+  padding-bottom: clamp(3rem, 8vw, 6rem);
+}
+
+#archive-app .archive-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .4rem 1.25rem;
+  flex-wrap: wrap;
+  padding-block: .3rem;
+  border-bottom: 1px solid var(--archive-rule);
+}
+
+#archive-app .archive-views {
+  display: flex;
+  align-items: center;
+  gap: clamp(.6rem, 2.4vw, 1.7rem);
+}
+
+#archive-app .archive-view {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  min-height: 2.75rem;
+  padding: .4rem .15rem;
+  color: var(--archive-ink);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+#archive-app .archive-view__count {
+  color: var(--archive-muted);
+  font-size: .76rem;
+  font-variant-numeric: tabular-nums;
+}
+
+#archive-app .archive-view:hover,
+#archive-app .archive-view[aria-current] {
+  border-bottom-color: var(--archive-accent);
+  color: var(--archive-accent);
+}
+
+#archive-app .archive-result-count,
+#archive-app .archive-result__meta {
+  color: var(--archive-muted);
+  margin: 0;
+}
+
+#archive-app .archive-result-count {
+  padding-block: .35rem;
+}
+
+#archive-app .archive-content {
+  width: min(100%, 54rem);
+}
+
+#archive-app .archive-group {
+  margin-top: clamp(1.45rem, 3vw, 2.35rem);
+}
+
+#archive-app .archive-group__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  padding-bottom: .85rem;
+  border-bottom: 1px solid var(--archive-ink);
+}
+
+#archive-app .archive-group__heading,
+#archive-app .archive-empty h2 {
+  margin: 0;
+  font: 700 clamp(1.65rem, 4vw, 2.3rem)/1.08 var(--archive-display);
+  letter-spacing: -.025em;
+  scroll-margin-top: 6.5rem;
+}
+
+#archive-app .archive-results {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+#archive-app .archive-result {
+  border-bottom: 1px solid var(--archive-rule);
+  padding-block: 1.05rem 1.2rem;
+}
+
+#archive-app .archive-result__title {
+  margin: .21rem 0 0;
+  font: 700 clamp(1.25rem, 2.8vw, 1.7rem)/1.15 var(--archive-display);
+  letter-spacing: -.015em;
+  overflow-wrap: anywhere;
+}
+
+#archive-app .archive-result__title a {
+  color: var(--archive-ink);
+  text-decoration: none;
+}
+
+#archive-app .archive-result__title a:hover {
+  color: var(--archive-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .16em;
+}
+
+#archive-app .archive-result__deck {
+  margin: .38rem 0 0;
+  max-width: 76ch;
+  color: var(--archive-muted);
+  line-height: 1.56;
+}
+
+#archive-app .archive-text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--archive-accent);
+  text-decoration: underline;
+  text-underline-offset: .22em;
+  text-decoration-thickness: 1px;
+  padding-block: .35rem;
+}
+
+#archive-app .archive-pagination {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .6rem 1rem;
+  margin-top: 1.35rem;
+  color: var(--archive-muted);
+}
+
+#archive-app .archive-empty {
+  padding-block: 2.5rem 4rem;
+}
+
+#archive-app .archive-empty a {
+  display: block;
+  width: fit-content;
+}
+
+#archive-app .archive-source-note {
+  margin: 1rem 0 0;
+  color: var(--archive-muted);
+}
+
+#archive-app .archive-loading {
+  margin: 0;
+  padding: 3rem 1.5rem 1rem;
+}
+
+#archive-app > .archive-submit {
+  margin: 0 1.5rem 2.5rem;
+  border-color: var(--archive-ink);
+}
+
+#archive-app :focus-visible {
+  outline: 2px solid var(--archive-accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 44rem) {
+  #archive-app .archive-inner {
+    width: calc(100% - 2rem);
+  }
+
+  #archive-app .archive-form {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  #archive-app .archive-form .archive-field:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 26rem) {
+  #archive-app .archive-controls {
+    justify-content: flex-start;
+  }
+}
