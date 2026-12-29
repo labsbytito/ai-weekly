@@ -4,6 +4,7 @@ import {join} from 'node:path';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
 const dist = join(root, 'dist');
+const origin = 'https://weekly.kiragulabs.com';
 const catalog = JSON.parse(await readFile(join(root,'catalog/catalog.json'),'utf8'));
 const {stories,sources} = catalog;
 const sections = [
@@ -31,6 +32,8 @@ const storyHref = (story) => `/stories/${encodeURIComponent(story.id)}/`;
 const sourceHref = (source) => `/sources/${encodeURIComponent(source.id)}/`;
 const findHref = (s) => `/find/?q=${encodeURIComponent(s)}`;
 const detailMap = new Map(sources.map(s=>[s.url,s]));
+const pagePath = (path='') => path ? `/${String(path).replace(/^\/|\/$/g,'')}/` : '/';
+const canonicalUrl = (path='') => origin + pagePath(path);
 
 function imageEntry(story) {
   const t = story.title.toLowerCase();
@@ -51,11 +54,13 @@ function art(story, hero=false) {
     ${asset.credit ? `<figcaption>${asset.source ? `<a href="${url(asset.source)}">${safe(asset.credit)}</a>` : safe(asset.credit)}</figcaption>` : ''}
   </figure>`;
 }
-function shell(title, body, {section, description, archive=false}={}) {
+function shell(title, body, {section, description, archive=false, path=''}={}) {
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${safe(title==='AI Weekly' ? title : title+' · AI Weekly')}</title>
 <meta name="description" content="${safe(description ?? 'An independent weekly program for what changed in AI.')}">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="${safe(canonicalUrl(path))}">
 <meta name="theme-color" content="#f8f2e9">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/edition-switch.css">
 ${archive ? '<link rel="stylesheet" href="/archive.css"><script type="module" src="/archive.js"></script>' : ''}
@@ -152,7 +157,7 @@ function story(story) {
     <ul class="evidence-list">${editorialSources(story)}</ul></section>
     ${relatedTags(story.topics)}</div>
     <aside class="related"><h2>More from ${safe(story.shelf)}</h2><ul>${elsewhere.map(s=>`<li><a href="${storyHref(s)}">${safe(s.title)}</a></li>`).join('')}</ul></aside>
-    </article>`, {section:story.shelf,description:story.summary});
+    </article>`, {section:story.shelf,description:story.summary,path:`stories/${story.id}`});
 }
 function source(row) {
   const matching = stories.filter(s=>s.sources?.some(x=>x.url===row.url));
@@ -169,7 +174,7 @@ function source(row) {
   <a class="primary" href="${url(row.url)}">Open original at ${safe(row.publisher)}</a>
   ${matching.length?`<section class="evidence"><h2>In the edition</h2><ul class="evidence-list">${matching.map(s=>`<li><a href="${storyHref(s)}">${safe(s.title)}</a></li>`).join('')}</ul></section>`:''}
   ${relatedTags(row.topics)}
-  </div></article>`,{description:`Source record from ${row.publisher} in the AI Weekly archive.`});
+  </div></article>`,{description:`Source record from ${row.publisher} in the AI Weekly archive.`,path:`sources/${row.id}`});
 }
 async function page(path,html) {
   const dir=join(dist,path); await mkdir(dir,{recursive:true});
@@ -182,10 +187,21 @@ await writeFile(join(dist,'catalog.json'),JSON.stringify(catalog));
 await Promise.all([
   page('',home()),
   page('cinema',await cinemaEdition()),
-  page('find',shell('Find', '<div id="archive-app"><p>Loading the archive…</p><noscript><p>JavaScript is required for search. <a href="/sources/">Browse the source index</a>.</p></noscript></div>',{archive:true})),
-  page('about',shell('How we source stories',`<article class="wrap story-page"><div class="article-top"><p class="eyebrow">About the edition</p><h1>How we source stories</h1><p class="standfirst">What changed in AI, why it matters, and where you can check it yourself.</p></div><div class="article-body"><h2>The edition</h2><p>We pick 24 developments and write short explanations in plain English. Our links take you to release notes, research, reporting, or a creator’s original work. We identify demonstrations, proposals, and limited access where those distinctions matter.</p><h2>The source archive</h2><p>Indexed records include original reporting, announcements, and leads gathered for further checking. Each record states how it was dated and classed in the research. Several sources can cover one event.</p><p><a href="/find/?view=sources">Find a source</a></p></div></article>`)),
-  page('sources',shell('Source index',`<div class="wrap simple-index"><h1>Source index</h1><p><a href="/find/?view=sources">Search and filter sources</a></p><ul>${sources.map(s=>`<li><a href="${sourceHref(s)}">${safe(s.title)}</a> · ${safe(s.publisher)}</li>`).join('')}</ul></div>`)),
+  page('find',shell('Find', '<div id="archive-app"><p>Loading the archive…</p><noscript><p>JavaScript is required for search. <a href="/sources/">Browse the source index</a>.</p></noscript></div>',{archive:true,path:'find'})),
+  page('about',shell('How we source stories',`<article class="wrap story-page"><div class="article-top"><p class="eyebrow">About the edition</p><h1>How we source stories</h1><p class="standfirst">What changed in AI, why it matters, and where you can check it yourself.</p></div><div class="article-body"><h2>The edition</h2><p>We pick 24 developments and write short explanations in plain English. Our links take you to release notes, research, reporting, or a creator’s original work. We identify demonstrations, proposals, and limited access where those distinctions matter.</p><h2>The source archive</h2><p>Indexed records include original reporting, announcements, and leads gathered for further checking. Each record states how it was dated and classed in the research. Several sources can cover one event.</p><p><a href="/find/?view=sources">Find a source</a></p></div></article>`,{path:'about'})),
+  page('sources',shell('Source index',`<div class="wrap simple-index"><h1>Source index</h1><p><a href="/find/?view=sources">Search and filter sources</a></p><ul>${sources.map(s=>`<li><a href="${sourceHref(s)}">${safe(s.title)}</a> · ${safe(s.publisher)}</li>`).join('')}</ul></div>`,{path:'sources'})),
   ...stories.map(s=>page(`stories/${s.id}`,story(s))),
   ...sources.map(s=>page(`sources/${s.id}`,source(s)))
 ]);
+const sitemapPaths = [
+  '',
+  'cinema',
+  'find',
+  'about',
+  'sources',
+  ...stories.map(s=>`stories/${s.id}`),
+  ...sources.map(s=>`sources/${s.id}`)
+];
+await writeFile(join(dist,'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
+await writeFile(join(dist,'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapPaths.map(path=>`  <url><loc>${canonicalUrl(path)}</loc></url>`).join('\n')}\n</urlset>\n`);
 console.log(`Built ${stories.length} stories, ${sources.length} source pages, ${new Set(sources.map(s=>s.publisher)).size} domains`);

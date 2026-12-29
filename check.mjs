@@ -85,6 +85,12 @@ function checkPage(file) {
   const route = documentRoute(file)
   const title = markup.match(/<title\b[^>]*>([\s\S]*?)<\/title\s*>/i)?.[1]
   expect(includesRealText(title), route + ' has an empty or missing document title')
+  expect(!/\bnoindex\b/i.test(markup), route + ' is marked noindex')
+  expect(/<meta\s+name=["']robots["']\s+content=["']index,\s*follow["']/i.test(markup),
+    route + ' is missing an index,follow robots tag')
+  const canonical = markup.match(/<link\s+rel=["']canonical["']\s+href=["']([^"']+)["']/i)?.[1]
+  expect(canonical === 'https://weekly.kiragulabs.com' + route,
+    route + ' has the wrong canonical URL: ' + (canonical || '(missing)'))
 
   const links = new Set()
   const externalLinks = new Set()
@@ -179,6 +185,43 @@ try {
     'Find page is missing its archive mount or search form')
     expect(find.links.has('/archive.js') || /<script\b[^>]*\btype\s*=\s*["']module["']/i.test(find.markup),
     'Find page does not load its search module')
+  }
+
+  const robotsPath = join(root, 'robots.txt')
+  expect(isFile(robotsPath), 'robots.txt is missing')
+  if (isFile(robotsPath)) {
+    const robots = readFileSync(robotsPath, 'utf8')
+    expect(/^\s*Allow:\s*\/\s*$/m.test(robots), 'robots.txt does not Allow: /')
+    expect(!/^\s*Disallow:\s*\S+/m.test(robots), 'robots.txt contains a Disallow rule')
+    expect(robots.includes('Sitemap: https://weekly.kiragulabs.com/sitemap.xml'),
+      'robots.txt does not point to the sitemap')
+  }
+
+  const sitemapPath = join(root, 'sitemap.xml')
+  expect(isFile(sitemapPath), 'sitemap.xml is missing')
+  if (isFile(sitemapPath)) {
+    const sitemap = readFileSync(sitemapPath, 'utf8')
+    const locs = Array.from(sitemap.matchAll(/<loc>([^<]+)<\/loc>/g), match => match[1])
+    const expectedPaths = [
+      '/',
+      '/cinema/',
+      '/find/',
+      '/about/',
+      '/sources/',
+      ...stories.filter(story => stableId(story.id)).map(story => '/stories/' + story.id + '/'),
+      ...sources.filter(source => stableId(source.id)).map(source => '/sources/' + source.id + '/'),
+    ]
+    expect(locs.length === expectedPaths.length, 'Sitemap lists ' + locs.length + ' URLs, expected ' + expectedPaths.length)
+    for (const path of expectedPaths) {
+      const loc = 'https://weekly.kiragulabs.com' + path
+      expect(locs.includes(loc), 'Sitemap is missing ' + loc)
+      expect(fileForRoute(path), 'Sitemap lists a missing route: ' + path)
+    }
+    for (const loc of locs) {
+      const address = parseAddress(loc)
+      expect(address && address.origin === 'https://weekly.kiragulabs.com', 'Sitemap has a non-canonical URL: ' + loc)
+      if (address) expect(fileForRoute(address.pathname), 'Sitemap URL does not resolve: ' + loc)
+    }
   }
 
   if (!errors.length) {
